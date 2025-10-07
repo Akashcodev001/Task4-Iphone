@@ -1,0 +1,130 @@
+@font-face {
+    font-family: iph;
+    src: url(sf-pro-text_semibold.woff2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: iph;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    /* background-color: black; */
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    /* background-color: black; */
+}
+
+#nav {
+    height: 70px;
+    width: 100%;
+    background-color: rgb(36, 36, 36);
+    display: flex;
+    /* justify-content: space-evenly; */
+    justify-content: center;
+    gap: 40px;
+    /* gap is like margin but it work only with flex and grid */
+    align-items: center;
+}
+
+#nav>a {
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+}
+
+#center {
+    height: 80%;
+    width: 100%;
+    background: url(https://www.apple.com/v/iphone-17-pro/b/images/overview/welcome/hero_endframe__xdzisdq1ppem_medium_2x.jpg);
+    background-size: cover;
+    /* text-align: center; */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding: 200px 0;
+}
+
+#center h1 {
+    color: white;
+    font-size: 50px;
+    font-weight: 600;
+}
+
+#center h5 {
+    color: white;
+    font-size: 40px;
+    font-weight: 300;
+}
+
+#links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0;
+    font-size: 25px;
+    font-weight: 300;
+}
+
+#links button {
+    color: white;
+    background-color: rgba(58, 58, 236, 0.954);
+    padding: 13px 20px;
+    border: none;
+    border-radius: 30px;
+}
+
+
+/* #center #iphone {
+    height: 289.5px;
+    width: 292px;
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
+} */
+
+#middle {
+    height: 80%;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    color: white;
+    flex-direction: column;
+    justify-content: center;
+    background: url(https://www.apple.com/v/iphone-17-pro/b/images/overview/design/design_endframe__ckynsj4a5lua_medium_2x.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+#info {
+    width: 60%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+#textt {
+    position: absolute;
+    top: 80px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#textt>p {
+    font-size: 20px;
+    color: orange;
+    font-weight: 700;
+}
+
+#middle>h1 {
+    font-size: 50px;
+    font-weight: 700;
+}
